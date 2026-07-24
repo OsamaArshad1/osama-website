@@ -13,13 +13,18 @@
     <!-- Navigation Bar -->
     <nav>
         <div class="nav-inner">
-            <a href="#home" class="nav-brand">OA<span>.</span></a>
-            <ul>
+            <a href="#home" class="nav-brand">Osama Arshad<span>.</span></a>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -43,12 +48,35 @@
         </div>
     </header>
 
+    <!-- Stats Section -->
+    <section class="stats-bar">
+        <div class="stats-inner">
+            <div class="stat">
+                <span class="stat-number" data-target="15" data-suffix="+">0+</span>
+                <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="5" data-suffix="+">0+</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="2" data-suffix="+">0+</span>
+                <span class="stat-label">Years in .NET</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="9" data-suffix="">0</span>
+                <span class="stat-label">Certifications</span>
+            </div>
+        </div>
+    </section>
+
 <!-- Summary Section -->
 <section id="summary" class="container reveal">
     <div class="summary-description">
         <h2>Summary</h2>
         <p>Osama Arshad | Computer Science Graduate | COMSATS Lahore</p>
-        <p>A .NET Developer specializing in C#, ASP.NET MVC, Blazor, and SQL Server, with additional experience in Python (Web Scraping, Data Scraping, Web Automation) and JavaScript. Continuous Learner | Team Player | Problem Solver | Dedicated to Personal & Professional Growth. Currently building and maintaining enterprise-grade applications as a Software Engineer at DPSKW. Eager to contribute data-driven, scalable .NET solutions that drive business growth and societal impact.</p>
+        <p>A .NET Developer specializing in C#, ASP.NET MVC, Blazor, and SQL Server, currently building and maintaining enterprise-grade applications as a Software Engineer at DPSKW. I bring additional experience in Python (Web Scraping, Data Scraping, Web Automation) and JavaScript, giving me a broader toolkit for solving problems beyond the core .NET stack.</p>
+        <p>I'm a continuous learner, a team player, and a problem solver, dedicated to both personal and professional growth. I'm eager to contribute data-driven, scalable .NET solutions that drive real business growth and societal impact.</p>
         <p>Let's Connect! Open to new opportunities and collaborations in the exciting realm of .NET Software Engineering.</p>
     </div>
 </section>
@@ -63,12 +91,13 @@
             <h3>.NET Developer</h3>
             <p><strong>Digital Processing Systems Kuwait (DPSKW)</strong> - July 2024 - Present , Kuwait</p>
             <ul>
-                <li>.NET Development: Building and maintaining enterprise applications with C# and the .NET Framework, writing clean, efficient, and maintainable code.</li>
-                <li>Database Management: Working with MySQL & Microsoft SQL Server to design, implement, and manage databases, ensuring data integrity.</li>
+                <li>Contributed to enterprise-level government web applications using .NET Framework, C#, HTML, CSS, and JavaScript, supporting both public websites and internal backoffice systems.</li>
+                <li>Led efforts to fix errors and improve performance for a government client website.</li>
+                <li>Developed RDLC reports for .NET Framework-based web systems.</li>
+                <li>Database Management: Managed MySQL & Microsoft SQL Server databases, ensuring data integrity.</li>
                 <li>Blazor Development: Building interactive web applications using C#, applying Blazor's components, layouts, and routing.</li>
-                <li>Collaborative Projects: Working with senior developers and cross-functional teams to design and implement software solutions.</li>
+                <li>Developed and automated business processes using Blue Prism RPA.</li>
                 <li>Debugging and Testing: Identifying and fixing bugs, writing and executing unit tests.</li>
-                <li>Continuous Learning: Keeping up-to-date with .NET ecosystem trends and technologies.</li>
             </ul>
         </div>
         <div class="job-description">
@@ -94,14 +123,16 @@
                 <div class="project-icon">🌱</div>
                 <div class="project-body">
                     <h3>GreenCycle Platform</h3>
-                    <p>A bilingual (Arabic/English) web platform for sustainable waste management in Kuwait — connects individuals and businesses with registered recycling companies, with waste submission, company directory, and performance-tracking dashboards.</p>
+                    <p>A mobile-friendly waste management platform connecting individuals and businesses with recycling initiatives in Kuwait.</p>
                     <div class="tech-tags">
-                        <span class="tag">C#</span>
-                        <span class="tag">ASP.NET MVC</span>
-                        <span class="tag">Entity Framework</span>
-                        <span class="tag">SQL Server</span>
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
                     </div>
-                    <a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit Project ↗</a>
+                    <div class="project-links">
+                        <a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit Project ↗</a>
+                        <a href="https://osamaarshad1.github.io/GreenCycle/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">View on GitHub ↗</a>
+                    </div>
                 </div>
             </div>
             <div class="project-card">
@@ -120,49 +151,6 @@
         </div>
     </section>
 
-    <section id="education" class="container reveal">
-        <h2>Education</h2>
-        <div class="education">
-            <div class="education-content">
-                <img src="comsats.jpg" alt="DPSKW Logo" class="education-logo">
-                <div class="education-text">
-                    <h3>COMSATS University Islamabad</h3>
-                    <p>Bachelor of Science - BS, Computer Science (September 2019 - July 2023)</p>
-                </div>
-            </div>
-        </div>
-        <div class="education">
-            <div class="education-content">
-                <img src="pgc.png" alt="Punjab Group of Colleges Logo" class="education-logo">
-                <div class="education-text">
-                    <h3>Punjab Group of Colleges</h3>
-                    <p>Intermediate, Computer Science (July 2017 - June 2019)</p>
-                </div>
-            </div>
-        </div>
-        <div class="education">
-            <div class="education-content">
-                <img src="psck.png" alt="Pakistan School Salmiya Kuwait Logo" class="education-logo">
-                <div class="education-text">
-                    <h3>Pakistan School Salmiya Kuwait</h3>
-                    <p>Matriculation, Mathematics and Computer Science (September 2015 - April 2017)</p>
-                </div>
-            </div>
-        </div>
-        <div class="education">
-            <div class="education-content">
-                <img src="wazara.jpg" alt="Pakistan School Salmiya Kuwait Logo" class="education-logo">
-
-                <div class="education-text">
-
-                    <h3>Masjid Ghanimah tul Muzaini</h3>
-                    <p>Hifz e Quran, Memorization of the Holy Quran (June 2014 - August 2015)</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
     <!-- Skills Section -->
     <section id="skills" class="container reveal">
         <h2>Top Skills</h2>
@@ -173,10 +161,15 @@
             <span class="pill">Entity Framework</span>
             <span class="pill">Microsoft SQL Server</span>
             <span class="pill">MySQL</span>
-            <span class="pill">Azure</span>
+            <span class="pill">Azure Functions</span>
+            <span class="pill">Azure App Services</span>
+            <span class="pill">CosmosDB</span>
             <span class="pill">REST APIs</span>
             <span class="pill">Blue Prism</span>
             <span class="pill">Python</span>
+            <span class="pill">HTML</span>
+            <span class="pill">CSS</span>
+            <span class="pill">JavaScript</span>
         </div>
         <h2>Languages</h2>
         <div class="skill-pills">
@@ -186,9 +179,10 @@
         </div>
         <h2>Certifications</h2>
         <ul>
-            <li>Microsoft Certified Azure Developer Associate  </li>
+            <li>Microsoft Certified: Azure Developer Associate (AZ-204)</li>
             <li>Blue Prism Certified Associate Developer</li>
-            <li>The Complete 2021 Web Development Bootcamp</li>
+            <li>The Complete 2024 Web Development Bootcamp (Udemy)</li>
+            <li>C# Basics for Beginners: Learn C# Fundamentals by Coding (Udemy)</li>
             <li>Introduction to Deep Learning in Python</li>
             <li>100 Days of Code: The Complete Python Pro Bootcamp for 2023</li>
             <li>Introduction to TensorFlow in Python</li>
@@ -206,7 +200,69 @@
             <li>President, COMSATS Islamic & Cultural Society (CICS) — Feb 2022 - Aug 2022</li>
             <li>Secretary General, COMSATS Islamic & Cultural Society (CICS) — Sep 2021 - Jan 2022</li>
         </ul>
+        <h2>Interests</h2>
+        <div class="skill-pills">
+            <span class="pill">Travelling</span>
+            <span class="pill">Reading Books</span>
+            <span class="pill">Table Tennis</span>
+        </div>
     </section>
+
+    <!-- Education Section -->
+    <section id="education" class="container reveal">
+        <h2>Education</h2>
+        <div class="education-grid">
+            <div class="education-card">
+                <div class="edu-logo-wrap">
+                    <img src="comsats.jpg" alt="COMSATS University Islamabad logo" class="education-logo">
+                </div>
+                <div class="education-text">
+                    <div class="edu-header">
+                        <h3>COMSATS University Islamabad</h3>
+                        <span class="edu-date">Sep 2019 – Jul 2023</span>
+                    </div>
+                    <p>Bachelor of Science - BS, Computer Science</p>
+                </div>
+            </div>
+            <div class="education-card">
+                <div class="edu-logo-wrap">
+                    <img src="pgc.png" alt="Punjab Group of Colleges logo" class="education-logo">
+                </div>
+                <div class="education-text">
+                    <div class="edu-header">
+                        <h3>Punjab Group of Colleges</h3>
+                        <span class="edu-date">Jul 2017 – Jun 2019</span>
+                    </div>
+                    <p>Intermediate, Computer Science</p>
+                </div>
+            </div>
+            <div class="education-card">
+                <div class="edu-logo-wrap">
+                    <img src="psck.png" alt="Pakistan School Salmiya Kuwait logo" class="education-logo">
+                </div>
+                <div class="education-text">
+                    <div class="edu-header">
+                        <h3>Pakistan School Salmiya Kuwait</h3>
+                        <span class="edu-date">Sep 2015 – Apr 2017</span>
+                    </div>
+                    <p>Matriculation, Mathematics and Computer Science</p>
+                </div>
+            </div>
+            <div class="education-card">
+                <div class="edu-logo-wrap">
+                    <img src="wazara.jpg" alt="Masjid Ghanimah tul Muzaini logo" class="education-logo">
+                </div>
+                <div class="education-text">
+                    <div class="edu-header">
+                        <h3>Masjid Ghanimah tul Muzaini</h3>
+                        <span class="edu-date">Jun 2014 – Aug 2015</span>
+                    </div>
+                    <p>Hifz e Quran, Memorization of the Holy Quran</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
 <!-- Contact Section -->
 <section id="contact" class="container reveal">
     <h2>Contact</h2>
@@ -215,6 +271,7 @@
         <p><strong>Phone:</strong> <a href="tel:+96566359706">+965 6635 9706</a></p>
         <p><strong>Email:</strong> <a href="mailto:irshadosama78@gmail.com">irshadosama78@gmail.com</a></p>
         <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer">linkedin.com/in/osamaarshad1</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer">github.com/OsamaArshad1</a></p>
     </div>
 </section>
 
@@ -222,7 +279,7 @@
 <footer>
     <div class="footer-inner">
         <div class="footer-brand">
-            <span class="nav-brand">OA<span>.</span></span>
+            <span class="nav-brand">Osama Arshad<span>.</span></span>
             <p>.NET Developer building reliable, data-driven applications.</p>
         </div>
         <ul class="footer-links">
@@ -235,6 +292,7 @@
             <a href="tel:+96566359706" title="Phone">+965 6635 9706</a>
             <a href="mailto:irshadosama78@gmail.com" title="Email">Email</a>
             <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a>
+            <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a>
         </div>
     </div>
     <div class="footer-bottom">
