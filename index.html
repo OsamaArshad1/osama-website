@@ -3,54 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osama Arshad - Junior Software Engineer</title>
+    <title>Osama Arshad - .NET Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Navigation Bar -->
     <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+        <div class="nav-inner">
+            <a href="#home" class="nav-brand">OA<span>.</span></a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
     </nav>
 
     <!-- Header Section -->
     <header id="home">
-        <img src="dp-red.jpg" alt="Osama Arshad" class="profile-img">
-        <h1>Osama Arshad</h1>
-        <p>Jr. Software Engineer @ DPSKW | Microsoft Certified Azure Developer | CUI' 23 | C# | Blazor | Blue Prism Developer </p>
+        <div class="header-bg-shapes">
+            <span class="shape shape-1"></span>
+            <span class="shape shape-2"></span>
+            <span class="shape shape-3"></span>
+        </div>
+        <div class="header-content">
+            <img src="dp-red.jpg" alt="Osama Arshad" class="profile-img">
+            <h1>Osama Arshad</h1>
+            <p class="tagline">.NET Developer @ DPSKW | C# | ASP.NET | Blazor | Microsoft Certified Azure Developer</p>
+            <div class="header-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
     </header>
 
 <!-- Summary Section -->
-<section id="summary" class="container">
+<section id="summary" class="container reveal">
     <div class="summary-description">
         <h2>Summary</h2>
         <p>Osama Arshad | Computer Science Graduate | COMSATS Lahore</p>
-        <p>Proficient in Python (Web Scraping, Data Scraping, Web Automation), C#, MySQL, MATLAB, and JavaScript. Continuous Learner | Team Player | Problem Solver | Dedicated to Personal & Professional Growth. Currently working as a Jr. Software Engineer at DPSKW. Eager to contribute data-driven solutions to complex problems, fostering business growth, and societal impact.</p>
-        <p>Let's Connect! Open to new opportunities and collaborations in the exciting realm of Software Engineering.</p>
+        <p>A .NET Developer specializing in C#, ASP.NET MVC, Blazor, and SQL Server, with additional experience in Python (Web Scraping, Data Scraping, Web Automation) and JavaScript. Continuous Learner | Team Player | Problem Solver | Dedicated to Personal & Professional Growth. Currently building and maintaining enterprise-grade applications as a Software Engineer at DPSKW. Eager to contribute data-driven, scalable .NET solutions that drive business growth and societal impact.</p>
+        <p>Let's Connect! Open to new opportunities and collaborations in the exciting realm of .NET Software Engineering.</p>
     </div>
 </section>
 
 
     <!-- Experience Section -->
-    <section id="experience" class="container">
+    <section id="experience" class="container reveal">
         <h2>Experience</h2>
-        
+
         <div class="job-description">
             <img src="dpskw_logo.jpeg" alt="DPSKW Logo" class="job-logo">
-            <h3>Junior Software Engineer</h3>
+            <h3>.NET Developer</h3>
             <p><strong>Digital Processing Systems Kuwait (DPSKW)</strong> - July 2024 - Present , Kuwait</p>
             <ul>
-                <li>C# Development: Utilizing C# to develop and maintain software applications, including writing clean, efficient, and maintainable code.</li>
-                <li>Database Management: Working with MySQL & Microsoft SQL to design, implement, and manage databases, ensuring data integrity.</li>
-                <li>Blazor Development: Building interactive web applications using C#, learning and applying Blazor’s components, layouts, and routing.</li>
+                <li>.NET Development: Building and maintaining enterprise applications with C# and the .NET Framework, writing clean, efficient, and maintainable code.</li>
+                <li>Database Management: Working with MySQL & Microsoft SQL Server to design, implement, and manage databases, ensuring data integrity.</li>
+                <li>Blazor Development: Building interactive web applications using C#, applying Blazor's components, layouts, and routing.</li>
                 <li>Collaborative Projects: Working with senior developers and cross-functional teams to design and implement software solutions.</li>
                 <li>Debugging and Testing: Identifying and fixing bugs, writing and executing unit tests.</li>
-                <li>Continuous Learning: Keeping up-to-date with industry trends and technologies.</li>
+                <li>Continuous Learning: Keeping up-to-date with .NET ecosystem trends and technologies.</li>
             </ul>
         </div>
         <div class="job-description">
@@ -65,10 +83,44 @@
                 <li>Developed a Python Flask-Based Website featuring user authentication and dynamic fitness regimen generation.</li>
             </ul>
         </div>
-        
-        <hr>
+
     </section>
-    <section id="education" class="container">
+
+    <!-- Projects Section -->
+    <section id="projects" class="container reveal">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-icon">🌱</div>
+                <div class="project-body">
+                    <h3>GreenCycle Platform</h3>
+                    <p>A bilingual (Arabic/English) web platform for sustainable waste management in Kuwait — connects individuals and businesses with registered recycling companies, with waste submission, company directory, and performance-tracking dashboards.</p>
+                    <div class="tech-tags">
+                        <span class="tag">C#</span>
+                        <span class="tag">ASP.NET MVC</span>
+                        <span class="tag">Entity Framework</span>
+                        <span class="tag">SQL Server</span>
+                    </div>
+                    <a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit Project ↗</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">🔬</div>
+                <div class="project-body">
+                    <h3>Skin Cancer Detection Using Deep Learning</h3>
+                    <p>Final year project applying computer vision and deep learning to detect skin cancer from uploaded skin images, aimed at supporting earlier, more accessible diagnosis. Associated with COMSATS University Islamabad.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">TensorFlow/Keras</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="container reveal">
         <h2>Education</h2>
         <div class="education">
             <div class="education-content">
@@ -100,35 +152,42 @@
         <div class="education">
             <div class="education-content">
                 <img src="wazara.jpg" alt="Pakistan School Salmiya Kuwait Logo" class="education-logo">
-               
+
                 <div class="education-text">
-               
+
                     <h3>Masjid Ghanimah tul Muzaini</h3>
                     <p>Hifz e Quran, Memorization of the Holy Quran (June 2014 - August 2015)</p>
                 </div>
             </div>
         </div>
     </section>
-    
-    
+
+
     <!-- Skills Section -->
-    <section id="skills" class="container">
+    <section id="skills" class="container reveal">
         <h2>Top Skills</h2>
-        <ul>
-            <li>C#</li>
-            <li>Blazor</li>
-            <li>MySQL</li>
-            <li>Microsoft SQL</li>
-        </ul>
+        <div class="skill-pills">
+            <span class="pill">C#</span>
+            <span class="pill">.NET / ASP.NET MVC</span>
+            <span class="pill">Blazor</span>
+            <span class="pill">Entity Framework</span>
+            <span class="pill">Microsoft SQL Server</span>
+            <span class="pill">MySQL</span>
+            <span class="pill">Azure</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">Blue Prism</span>
+            <span class="pill">Python</span>
+        </div>
         <h2>Languages</h2>
-        <ul>
-            <li>Urdu (Native or Bilingual)</li>
-            <li>Arabic (Limited Working)</li>
-            <li>English (Professional Working)</li>
-        </ul>
+        <div class="skill-pills">
+            <span class="pill">Urdu (Native or Bilingual)</span>
+            <span class="pill">Arabic (Limited Working)</span>
+            <span class="pill">English (Professional Working)</span>
+        </div>
         <h2>Certifications</h2>
         <ul>
             <li>Microsoft Certified Azure Developer Associate  </li>
+            <li>Blue Prism Certified Associate Developer</li>
             <li>The Complete 2021 Web Development Bootcamp</li>
             <li>Introduction to Deep Learning in Python</li>
             <li>100 Days of Code: The Complete Python Pro Bootcamp for 2023</li>
@@ -137,29 +196,52 @@
         </ul>
         <h2>Honors & Awards</h2>
         <ul>
-            <li>Hafiz-e-Qur'an</li>
+            <li>Hafiz-e-Qur'an — Government of Kuwait (2019)</li>
             <li>Holy Qur'an Memorization Competition (2nd Position)</li>
             <li>Holy Qur'an Memorization Competition (3rd Position)</li>
             <li>Quran Hafiz Competition 2018 (3rd Position)</li>
         </ul>
+        <h2>Volunteering</h2>
+        <ul>
+            <li>President, COMSATS Islamic & Cultural Society (CICS) — Feb 2022 - Aug 2022</li>
+            <li>Secretary General, COMSATS Islamic & Cultural Society (CICS) — Sep 2021 - Jan 2022</li>
+        </ul>
     </section>
 <!-- Contact Section -->
-<section id="contact" class="container">
+<section id="contact" class="container reveal">
     <h2>Contact</h2>
     <div class="contact-details">
         <p><strong>Location:</strong> Salmiya, Kuwait</p>
+        <p><strong>Phone:</strong> <a href="tel:+96566359706">+965 6635 9706</a></p>
         <p><strong>Email:</strong> <a href="mailto:irshadosama78@gmail.com">irshadosama78@gmail.com</a></p>
-        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/osamaarshad1" target="_blank">LinkedIn Profile</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer">linkedin.com/in/osamaarshad1</a></p>
     </div>
 </section>
 
 <!-- Footer Section -->
 <footer>
-    <div class="container">
-        <p>&copy; 2024 Osama Arshad. All rights reserved.</p>
-        <p><a href="#home">Back to Top</a></p>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="nav-brand">OA<span>.</span></span>
+            <p>.NET Developer building reliable, data-driven applications.</p>
+        </div>
+        <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="footer-social">
+            <a href="tel:+96566359706" title="Phone">+965 6635 9706</a>
+            <a href="mailto:irshadosama78@gmail.com" title="Email">Email</a>
+            <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Osama Arshad. All rights reserved. <a href="#home">Back to Top ↑</a></p>
     </div>
 </footer>
 
+<script src="script.js"></script>
 </body>
 </html>
