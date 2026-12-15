@@ -3,361 +3,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Osama Arshad - Software Engineer | .NET Developer</title>
+    <title>Osama Arshad | Software Engineer, .NET Developer</title>
     <meta name="description" content="Osama Arshad, Software Engineer with 3+ years of experience building enterprise .NET web applications for government clients. C#, ASP.NET, Azure, SQL Server, Claude Certified Architect.">
+    <meta name="theme-color" content="#0b1020">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav>
-        <div class="nav-inner">
-            <a href="#home" class="nav-brand">Osama Arshad<span>.</span></a>
-            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
+    <div class="progress" id="progress"></div>
+    <div class="glow" id="glow"></div>
+
+    <nav class="nav">
+        <div class="wrap nav-inner">
+            <a href="#home" class="brand"><span class="brand-mark">OA</span> Osama Arshad</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
             </ul>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">◐</button>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span></button>
         </div>
     </nav>
 
-    <!-- Header Section -->
-    <header id="home">
-        <div class="header-bg-shapes">
-            <span class="shape shape-1"></span>
-            <span class="shape shape-2"></span>
-            <span class="shape shape-3"></span>
-        </div>
-        <div class="header-content">
-            <img src="dp-red.jpg" alt="Osama Arshad" class="profile-img">
-            <h1>Osama Arshad</h1>
-            <p class="role">Software Engineer | .NET Developer | Claude Architect</p>
-            <p class="tagline">3+ years building secure, bilingual, full-stack enterprise applications for government clients. C# · ASP.NET · SQL Server · Azure</p>
-            <div class="header-cta">
-                <a href="#projects" class="btn btn-primary">View Projects</a>
-                <a href="#contact" class="btn btn-outline">Get In Touch</a>
-                <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+    <header id="home" class="hero">
+        <div class="wrap hero-grid">
+            <div class="hero-copy">
+                <span class="badge"><i class="dot"></i> Open to new opportunities</span>
+                <h1>Hi, I'm <span class="grad">Osama Arshad</span></h1>
+                <p class="hero-role">Software Engineer <span>/</span> .NET Developer <span>/</span> Claude Architect</p>
+                <p class="hero-text">I build secure, bilingual, full-stack enterprise applications for government clients, from database design and APIs to web interfaces, reports and automated workflows.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View my work</a>
+                    <a href="#contact" class="btn btn-ghost">Get in touch</a>
+                    <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+                </div>
+                <div class="hero-meta">
+                    <span>📍 Kuwait</span>
+                    <span>🏛️ Currently at DPSKW</span>
+                </div>
+            </div>
+            <div class="hero-side">
+                <div class="avatar-ring"><img src="dp-red.jpg" alt="Osama Arshad" class="avatar"></div>
+                <div class="code-card" aria-hidden="true">
+                    <div class="code-bar"><i></i><i></i><i></i><span>engineer.cs</span></div>
+<pre><code><span class="k">var</span> osama = <span class="k">new</span> <span class="t">Engineer</span>
+{
+    Role       = <span class="s">".NET Developer"</span>,
+    Stack      = [<span class="s">"C#"</span>, <span class="s">"ASP.NET"</span>, <span class="s">"SQL"</span>, <span class="s">"Azure"</span>],
+    Experience = <span class="n">3</span>,  <span class="c">// years+</span>
+    Ships      = <span class="k">true</span>
+};</code></pre>
+                </div>
             </div>
         </div>
     </header>
 
-    <!-- Stats Section -->
-    <section class="stats-bar">
-        <div class="stats-inner">
-            <div class="stat"><span class="stat-number" data-target="3" data-suffix="+">0+</span><span class="stat-label">Years Experience</span></div>
-            <div class="stat"><span class="stat-number" data-target="190" data-suffix="+">0+</span><span class="stat-label">Bugs &amp; Tickets Resolved</span></div>
-            <div class="stat"><span class="stat-number" data-target="38" data-suffix="">0</span><span class="stat-label">API Endpoints Built</span></div>
-            <div class="stat"><span class="stat-number" data-target="13" data-suffix="+">0+</span><span class="stat-label">Freelance Projects</span></div>
+    <section class="wrap stats">
+        <div class="stat"><span class="stat-number" data-target="3" data-suffix="+">0</span><span class="stat-label">Years of experience</span></div>
+        <div class="stat"><span class="stat-number" data-target="190" data-suffix="+">0</span><span class="stat-label">Bugs and tickets resolved</span></div>
+        <div class="stat"><span class="stat-number" data-target="38" data-suffix="">0</span><span class="stat-label">API endpoints built</span></div>
+        <div class="stat"><span class="stat-number" data-target="13" data-suffix="+">0</span><span class="stat-label">Freelance projects</span></div>
+    </section>
+
+    <main>
+    <section id="about" class="section wrap reveal">
+        <div class="section-head"><span class="eyebrow">01 / About</span><h2>Turning requirements into reliable software</h2></div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>I'm a software engineer with 3+ years of experience designing, developing, integrating and maintaining software, including 2+ years building enterprise .NET web applications for government clients and 13+ freelance Python projects.</p>
+                <p>I work closely with QA, business and client teams, own features through UAT and into production support, and use AI-assisted development to deliver faster while carefully reviewing every change before release.</p>
+            </div>
+            <div class="about-cards">
+                <div class="mini"><b>Full-stack delivery</b><span>Database scripts to public and back-office screens</span></div>
+                <div class="mini"><b>Integration</b><span>REST APIs, MFA, push notifications, digital signatures</span></div>
+                <div class="mini"><b>Bilingual systems</b><span>English and Arabic, right-to-left forms and reports</span></div>
+                <div class="mini"><b>AI-assisted workflow</b><span>Claude Agent SDK, MCP, prompt engineering</span></div>
+            </div>
         </div>
     </section>
 
-<!-- Summary Section -->
-<section id="summary" class="container reveal">
-    <div class="summary-description">
-        <h2>Profile</h2>
-        <p>Results-driven Software Engineer with 3+ years of experience designing, developing, integrating and maintaining software applications, including 2+ years building enterprise .NET web applications for government clients and 13+ freelance Python projects.</p>
-        <p>I turn business requirements into secure, bilingual, full-stack solutions, from database design and APIs to web interfaces, reports and automated workflows. I work closely with QA, business and client teams, own features through to production support, and use AI-assisted development to deliver faster while carefully reviewing every change before release.</p>
-        <div class="highlights">
-            <span class="chip">Full-stack .NET</span>
-            <span class="chip">REST API integration</span>
-            <span class="chip">Bilingual (Arabic/English)</span>
-            <span class="chip">UAT &amp; production support</span>
-            <span class="chip">AI-assisted development</span>
+    <section id="experience" class="section wrap reveal">
+        <div class="section-head"><span class="eyebrow">02 / Experience</span><h2>Where I've worked</h2></div>
+        <div class="timeline">
+            <article class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="card">
+                    <div class="card-top">
+                        <img src="dpskw_logo.jpeg" alt="DPSKW logo" class="logo">
+                        <div><h3>.NET Developer</h3><p class="muted">Digital Processing System Kuwait (DPSKW) · Kuwait</p></div>
+                        <span class="date">Jul 2024 – Present</span>
+                    </div>
+                    <ul class="bullets">
+                        <li>Deliver full-stack features for enterprise government systems, covering public websites and back-office applications, using C#, ASP.NET MVC, Web API and JavaScript.</li>
+                        <li>Resolved <b>190+ bugs and production tickets</b> in Jira, 100+ raised directly by the Ministry of Finance.</li>
+                        <li>Resolve about <b>75% of QA-reported defects within 1 day</b>.</li>
+                        <li>Designed and delivered <b>10+ RDLC reports</b> and certificate templates used daily by back-office staff.</li>
+                        <li>Own database work across MSSQL and MySQL, writing scripts for new modules and tuning queries.</li>
+                        <li>Introduced Claude AI tools (Agent SDK, MCP, prompt engineering) into the team's daily debugging and development.</li>
+                    </ul>
+                    <div class="sub-grid">
+                        <div class="sub">
+                            <h4>Tax Services System <small>Ministry of Finance · Jul 2025 – Present</small></h4>
+                            <ul class="bullets small">
+                                <li>Online portal for tax certificates and release of tax guarantees, with a staff back office for approvals.</li>
+                                <li>Built <b>3 modules end-to-end</b> with database scripts, Entity Framework models, approval workflow and bilingual forms.</li>
+                                <li>Took them through client UAT, fixing <b>90+ QA bugs</b>.</li>
+                                <li>Implemented <b>multi-factor authentication</b> and Sahel app push notifications.</li>
+                            </ul>
+                        </div>
+                        <div class="sub">
+                            <h4>Desktop Process Automation <small>FATWA Legal Dept. · Oct 2024 – Jun 2025</small></h4>
+                            <ul class="bullets small">
+                                <li>Merged separate C# and Python UI automation scripts into one end-to-end process.</li>
+                                <li>Replaced several separate runs with a single unified process that is simpler to operate.</li>
+                                <li>Configured and ran Blue Prism processes for recurring business tasks.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Web API</span><span>Entity Framework</span><span>MSSQL</span><span>MySQL</span><span>RDLC</span><span>Blue Prism</span></div>
+                </div>
+            </article>
+
+            <article class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="card">
+                    <div class="card-top">
+                        <span class="logo logo-emoji" aria-hidden="true">🌱</span>
+                        <div><h3>Full-Stack Developer</h3><p class="muted">Green Cycle Platform · Recycling marketplace</p></div>
+                        <span class="date">Mar 2026 – Aug 2026</span>
+                    </div>
+                    <ul class="bullets">
+                        <li>Built and launched a bilingual (Arabic/English) marketplace connecting households and businesses with recycling companies.</li>
+                        <li>Developed a <b>.NET 10 backend with 38 API endpoints</b> and an 8-table SQLite database for sign-up, email OTP login, waste submissions with images, bidding and reviews.</li>
+                        <li>Built 22 bilingual pages and automated deployment with GitHub Actions.</li>
+                    </ul>
+                    <div class="tags"><span>.NET 10</span><span>SQLite</span><span>REST API</span><span>GitHub Actions</span></div>
+                </div>
+            </article>
+
+            <article class="tl-item">
+                <span class="tl-dot"></span>
+                <div class="card">
+                    <div class="card-top">
+                        <img src="fiverr-1.svg" alt="Fiverr logo" class="logo">
+                        <div><h3>Python Developer (Freelance)</h3><p class="muted">Fiverr · Remote, part-time</p></div>
+                        <span class="date">Mar 2021 – Feb 2024</span>
+                    </div>
+                    <ul class="bullets">
+                        <li>Delivered <b>13+ client projects</b> across web scraping, browser automation and web applications.</li>
+                        <li>Extracted 1,800+ records from the SAP Partner Finder website using Selenium.</li>
+                        <li>Built Flask web applications from client requirements through to final handover.</li>
+                    </ul>
+                    <div class="tags"><span>Python</span><span>Selenium</span><span>Flask</span></div>
+                </div>
+            </article>
         </div>
-    </div>
-</section>
-
-
-<!-- Experience Section -->
-    <section id="experience" class="container reveal">
-        <h2>Experience</h2>
-
-        <div class="job-description">
-            <img src="dpskw_logo.jpeg" alt="DPSKW Logo" class="job-logo">
-            <div class="job-head"><h3>.NET Developer</h3><span class="edu-date">July 2024 – Present</span></div>
-            <p class="job-company"><strong>Digital Processing System Kuwait (DPSKW)</strong> · Kuwait</p>
-            <ul>
-                <li>Deliver full-stack features for enterprise government systems, covering public websites and internal back-office applications, using C#, ASP.NET MVC, Web API and JavaScript.</li>
-                <li>Resolved <strong>190+ bugs and production support tickets</strong> in Jira, including 100+ raised directly by the Ministry of Finance, covering workflow, validation, localization and report issues.</li>
-                <li>Resolve about <strong>75% of QA-reported defects within 1 day</strong>.</li>
-                <li>Designed and delivered <strong>10+ RDLC reports</strong> and certificate templates used by back-office staff for daily operations and management review.</li>
-                <li>Own database work across MSSQL and MySQL, writing insert and update scripts for new modules and tuning MySQL queries.</li>
-                <li>Introduced Claude AI tools (Agent SDK, MCP, prompt engineering) into the team's daily debugging and development.</li>
-            </ul>
-
-            <div class="key-project">
-                <h4>Key Project: Tax Services System, Ministry of Finance <span>July 2025 – Present</span></h4>
-                <ul>
-                    <li>Contributed to an online portal where companies and individuals apply for tax certificates and release of tax guarantees, with a back office for staff to review and approve requests.</li>
-                    <li>Implemented <strong>3 modules end-to-end</strong> (To Whom It May Concern certificates, payment waiver for disabled applicants, Actual Beneficiary tab): database scripts, Entity Framework models, approval workflow and bilingual forms.</li>
-                    <li>Took all 3 modules through client UAT, fixing <strong>90+ QA bugs</strong> along the way.</li>
-                    <li>Implemented <strong>multi-factor authentication (MFA)</strong> for the public portal.</li>
-                    <li>Built and fixed Sahel app push notifications for request status updates and supported the MOFA certificate services integration.</li>
-                </ul>
-            </div>
-
-            <div class="key-project">
-                <h4>Key Project: Desktop Process Automation, FATWA Legal Dept. <span>Oct 2024 – June 2025</span></h4>
-                <ul>
-                    <li>Merged separate C# and Python UI automation scripts into one end-to-end process that reads, enters and validates data across .NET desktop application screens.</li>
-                    <li>Replaced several separate runs with one unified process, making the automation simpler to operate and maintain.</li>
-                    <li>Configured and ran Blue Prism processes for recurring business tasks.</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="job-description">
-            <span class="job-logo job-emoji" aria-hidden="true">🌱</span>
-            <div class="job-head"><h3>Full-Stack Developer (Project)</h3><span class="edu-date">Mar 2026 – Aug 2026</span></div>
-            <p class="job-company"><strong>Green Cycle Platform</strong> · Recycling Marketplace · <a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer">greencycleplatform.com</a></p>
-            <ul>
-                <li>Built and launched a bilingual (Arabic/English) marketplace connecting households and businesses with recycling companies and scrap managers.</li>
-                <li>Developed a <strong>.NET 10 backend with 38 API endpoints</strong> and an 8-table SQLite database for company sign-up, email OTP login, waste submissions with images, recycler bidding and company reviews.</li>
-                <li>Developed 22 bilingual web pages and set up automatic deployment to GitHub Pages with GitHub Actions.</li>
-            </ul>
-        </div>
-
-        <div class="job-description">
-            <img src="fiverr-1.svg" alt="Fiverr Logo" class="job-logo">
-            <div class="job-head"><h3>Python Developer (Freelance, part-time)</h3><span class="edu-date">Mar 2021 – Feb 2024</span></div>
-            <p class="job-company"><strong>Fiverr</strong> · Remote</p>
-            <ul>
-                <li>Delivered <strong>13+ client projects</strong> covering web scraping, browser automation and web applications.</li>
-                <li>Extracted 1,800+ records from the SAP Partner Finder website using Selenium.</li>
-                <li>Built Flask web applications from client requirements through to final handover.</li>
-            </ul>
-        </div>
-
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="container reveal">
-        <h2>Portfolio</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-icon">🌱</div>
+    <section id="projects" class="section wrap reveal">
+        <div class="section-head"><span class="eyebrow">03 / Projects</span><h2>Selected work</h2></div>
+        <div class="projects">
+            <article class="project tilt">
+                <div class="project-visual v-green">🌱</div>
                 <div class="project-body">
                     <h3>Green Cycle Platform</h3>
-                    <p>Live bilingual (Arabic/English) recycling marketplace connecting households and businesses with recycling companies and scrap managers. Features company sign-up, email OTP login, waste submissions with images, recycler bidding and company reviews.</p>
-                    <ul class="project-points">
-                        <li>38 API endpoints, 8-table SQLite database</li>
-                        <li>22 bilingual pages, CI/CD with GitHub Actions</li>
-                    </ul>
-                    <div class="tech-tags">
-                        <span class="tag">.NET 10</span>
-                        <span class="tag">C#</span>
-                        <span class="tag">SQLite</span>
-                        <span class="tag">REST API</span>
-                        <span class="tag">GitHub Actions</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit Project ↗</a>
-                        <a href="https://osamaarshad1.github.io/GreenCycle/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">Frontend ↗</a>
-                    </div>
+                    <p>Live bilingual recycling marketplace with company sign-up, email OTP login, waste submissions with images, recycler bidding and reviews.</p>
+                    <ul class="metrics"><li><b>38</b> API endpoints</li><li><b>22</b> bilingual pages</li><li><b>CI/CD</b> via GitHub Actions</li></ul>
+                    <div class="tags"><span>.NET 10</span><span>C#</span><span>SQLite</span><span>REST API</span></div>
+                    <div class="links"><a href="https://greencycleplatform.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live site ↗</a><a href="https://osamaarshad1.github.io/GreenCycle/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Frontend ↗</a></div>
                 </div>
-            </div>
-            <div class="project-card">
-                <div class="project-icon">📖</div>
+            </article>
+            <article class="project tilt">
+                <div class="project-visual v-purple">📖</div>
                 <div class="project-body">
                     <h3>HifzTracker</h3>
-                    <p>An app that helps Quran memorizers (huffaz) track their Hifz progress and stay consistent with revision. Built from my own experience of memorizing the Quran.</p>
-                    <div class="tech-tags">
-                        <span class="tag">Progress Tracking</span>
-                        <span class="tag">Revision Planning</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/OsamaArshad1/HifzTracker" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on GitHub ↗</a>
-                    </div>
+                    <p>An app that helps Quran memorizers track their Hifz progress and stay consistent with revision, built from my own experience of memorizing the Quran.</p>
+                    <ul class="metrics"><li><b>Progress</b> tracking</li><li><b>Revision</b> planning</li></ul>
+                    <div class="links"><a href="https://github.com/OsamaArshad1/HifzTracker" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on GitHub ↗</a></div>
                 </div>
-            </div>
-            <div class="project-card">
-                <div class="project-icon">🏛️</div>
+            </article>
+            <article class="project tilt">
+                <div class="project-visual v-blue">🏛️</div>
                 <div class="project-body">
                     <h3>Tax Services System</h3>
-                    <p>Enterprise portal for the Ministry of Finance (Kuwait) where companies and individuals apply for tax certificates, with a back office for staff approval. Delivered at DPSKW.</p>
-                    <ul class="project-points">
-                        <li>3 modules end-to-end, 90+ UAT bugs fixed</li>
-                        <li>MFA, push notifications, bilingual forms</li>
-                    </ul>
-                    <div class="tech-tags">
-                        <span class="tag">C#</span>
-                        <span class="tag">ASP.NET MVC</span>
-                        <span class="tag">Entity Framework</span>
-                        <span class="tag">MSSQL</span>
-                    </div>
+                    <p>Enterprise portal for the Ministry of Finance (Kuwait) where companies and individuals apply for tax certificates, with a back office for staff approval.</p>
+                    <ul class="metrics"><li><b>3</b> modules end-to-end</li><li><b>90+</b> UAT bugs fixed</li><li><b>MFA</b> and push alerts</li></ul>
+                    <div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Entity Framework</span><span>MSSQL</span></div>
+                    <div class="links"><span class="note">Client project (private)</span></div>
                 </div>
-            </div>
-            <div class="project-card">
-                <div class="project-icon">🤖</div>
+            </article>
+            <article class="project tilt">
+                <div class="project-visual v-orange">🤖</div>
                 <div class="project-body">
                     <h3>Desktop Process Automation</h3>
-                    <p>Unified end-to-end automation for the FATWA Legal Department, merging C# and Python UI scripts into one process that reads, enters and validates data in .NET desktop apps.</p>
-                    <div class="tech-tags">
-                        <span class="tag">C#</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">Blue Prism RPA</span>
-                    </div>
+                    <p>Unified end-to-end automation for the FATWA Legal Department, reading, entering and validating data across .NET desktop application screens.</p>
+                    <ul class="metrics"><li><b>2</b> scripts merged into 1 process</li><li><b>RPA</b> with Blue Prism</li></ul>
+                    <div class="tags"><span>C#</span><span>Python</span><span>Blue Prism</span></div>
+                    <div class="links"><span class="note">Client project (private)</span></div>
                 </div>
-            </div>
-            <div class="project-card">
-                <div class="project-icon">🔬</div>
-                <div class="project-body">
-                    <h3>Skin Cancer Detection Using Deep Learning</h3>
-                    <p>Final year project applying computer vision and deep learning to detect skin cancer from uploaded skin images, aimed at supporting earlier, more accessible diagnosis. COMSATS University Islamabad.</p>
-                    <div class="tech-tags">
-                        <span class="tag">Python</span>
-                        <span class="tag">Deep Learning</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">TensorFlow/Keras</span>
-                    </div>
-                </div>
-            </div>
+            </article>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="container reveal">
-        <h2>Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-group"><h4>Languages</h4><div class="skill-pills"><span class="pill">C#</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">SQL</span><span class="pill">HTML</span><span class="pill">CSS</span></div></div>
-            <div class="skill-group"><h4>Frameworks</h4><div class="skill-pills"><span class="pill">.NET Framework</span><span class="pill">.NET 10</span><span class="pill">ASP.NET Core</span><span class="pill">ASP.NET MVC</span><span class="pill">Web API</span><span class="pill">Blazor</span><span class="pill">Entity Framework</span><span class="pill">AngularJS</span><span class="pill">React.JS</span><span class="pill">Node.JS</span><span class="pill">Flask</span><span class="pill">Selenium</span></div></div>
-            <div class="skill-group"><h4>Databases</h4><div class="skill-pills"><span class="pill">SQL Server</span><span class="pill">MySQL</span><span class="pill">SQLite</span><span class="pill">Azure Cosmos DB</span><span class="pill">MongoDB</span></div></div>
-            <div class="skill-group"><h4>Cloud &amp; DevOps</h4><div class="skill-pills"><span class="pill">Azure Functions</span><span class="pill">Azure App Service</span><span class="pill">Git</span><span class="pill">GitHub Actions (CI/CD)</span></div></div>
-            <div class="skill-group"><h4>Integration</h4><div class="skill-pills"><span class="pill">REST APIs</span><span class="pill">Third-party services</span><span class="pill">Digital signatures</span><span class="pill">Push notifications</span><span class="pill">MFA</span></div></div>
-            <div class="skill-group"><h4>Automation &amp; Reporting</h4><div class="skill-pills"><span class="pill">Blue Prism RPA</span><span class="pill">UI automation</span><span class="pill">Web scraping</span><span class="pill">RDLC reports</span><span class="pill">Windows Services</span><span class="pill">English/Arabic localization</span></div></div>
-            <div class="skill-group"><h4>AI-Assisted Development</h4><div class="skill-pills"><span class="pill">Claude Agent SDK</span><span class="pill">MCP</span><span class="pill">Prompt engineering</span></div></div>
-            <div class="skill-group"><h4>Tools</h4><div class="skill-pills"><span class="pill">Visual Studio</span><span class="pill">SSMS</span><span class="pill">Jira</span></div></div>
+    <section id="skills" class="section wrap reveal">
+        <div class="section-head"><span class="eyebrow">04 / Skills</span><h2>Tools I work with</h2></div>
+        <div class="skills">
+            <div class="skill"><h4>Languages</h4><div class="tags"><span>C#</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>HTML</span><span>CSS</span></div></div>
+            <div class="skill"><h4>Frameworks</h4><div class="tags"><span>.NET 10</span><span>.NET Framework</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Web API</span><span>Blazor</span><span>Entity Framework</span><span>AngularJS</span><span>React</span><span>Node.js</span><span>Flask</span><span>Selenium</span></div></div>
+            <div class="skill"><h4>Databases</h4><div class="tags"><span>SQL Server</span><span>MySQL</span><span>SQLite</span><span>Cosmos DB</span><span>MongoDB</span></div></div>
+            <div class="skill"><h4>Cloud and DevOps</h4><div class="tags"><span>Azure Functions</span><span>Azure App Service</span><span>Git</span><span>GitHub Actions</span></div></div>
+            <div class="skill"><h4>Integration</h4><div class="tags"><span>REST APIs</span><span>Third-party services</span><span>Digital signatures</span><span>Push notifications</span><span>MFA</span></div></div>
+            <div class="skill"><h4>Automation and reporting</h4><div class="tags"><span>Blue Prism RPA</span><span>UI automation</span><span>Web scraping</span><span>RDLC</span><span>Windows Services</span><span>Localization (EN/AR)</span></div></div>
+            <div class="skill"><h4>AI-assisted development</h4><div class="tags"><span>Claude Agent SDK</span><span>MCP</span><span>Prompt engineering</span></div></div>
+            <div class="skill"><h4>Tools</h4><div class="tags"><span>Visual Studio</span><span>SSMS</span><span>Jira</span></div></div>
         </div>
 
-        <h2>Certifications</h2>
-        <ul class="cert-list">
-            <li><div><strong>Claude Certified Architect – Foundations</strong>, Anthropic</div><span>2026</span></li>
-            <li><div><strong>Blue Prism Certified Associate Developer</strong>, SS&amp;C Blue Prism</div><span>2025</span></li>
-            <li><div><strong>Microsoft Certified: Azure Developer Associate (AZ-204)</strong>, Microsoft</div><span>2024</span></li>
-            <li><div><strong>100 Days of Code: The Complete Python Pro Bootcamp</strong>, Udemy</div><span>2022</span></li>
-            <li><div><strong>The Complete Full-Stack Web Development Bootcamp</strong>, Udemy</div><span>2020</span></li>
-        </ul>
-
-        <h2>Languages</h2>
-        <div class="skill-pills">
-            <span class="pill">Urdu (Native or Bilingual)</span>
-            <span class="pill">Arabic (Limited Working)</span>
-            <span class="pill">English (Professional Working)</span>
-        </div>
-        <h2>Honors &amp; Awards</h2>
-        <ul>
-            <li>Hafiz-e-Qur'an — Government of Kuwait (2019)</li>
-            <li>Holy Qur'an Memorization Competition (2nd Position)</li>
-            <li>Holy Qur'an Memorization Competition (3rd Position)</li>
-            <li>Quran Hafiz Competition 2018 (3rd Position)</li>
-        </ul>
-        <h2>Volunteering</h2>
-        <ul>
-            <li>President, COMSATS Islamic &amp; Cultural Society (CICS) — Feb 2022 - Aug 2022</li>
-            <li>Secretary General, COMSATS Islamic &amp; Cultural Society (CICS) — Sep 2021 - Jan 2022</li>
-        </ul>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="container reveal">
-        <h2>Education</h2>
-        <div class="education-grid">
-            <div class="education-card">
-                <div class="edu-logo-wrap">
-                    <img src="comsats.jpg" alt="COMSATS University Islamabad logo" class="education-logo">
-                </div>
-                <div class="education-text">
-                    <div class="edu-header">
-                        <h3>COMSATS University Islamabad</h3>
-                        <span class="edu-date">Sep 2019 – Jul 2023</span>
-                    </div>
-                    <p>Bachelor of Science - BS, Computer Science</p>
-                </div>
-            </div>
-            <div class="education-card">
-                <div class="edu-logo-wrap">
-                    <img src="pgc.png" alt="Punjab Group of Colleges logo" class="education-logo">
-                </div>
-                <div class="education-text">
-                    <div class="edu-header">
-                        <h3>Punjab Group of Colleges</h3>
-                        <span class="edu-date">Jul 2017 – Jun 2019</span>
-                    </div>
-                    <p>Intermediate, Computer Science</p>
-                </div>
-            </div>
-            <div class="education-card">
-                <div class="edu-logo-wrap">
-                    <img src="psck.png" alt="Pakistan School Salmiya Kuwait logo" class="education-logo">
-                </div>
-                <div class="education-text">
-                    <div class="edu-header">
-                        <h3>Pakistan School Salmiya Kuwait</h3>
-                        <span class="edu-date">Sep 2015 – Apr 2017</span>
-                    </div>
-                    <p>Matriculation, Mathematics and Computer Science</p>
-                </div>
-            </div>
-            <div class="education-card">
-                <div class="edu-logo-wrap">
-                    <img src="wazara.jpg" alt="Masjid Ghanimah tul Muzaini logo" class="education-logo">
-                </div>
-                <div class="education-text">
-                    <div class="edu-header">
-                        <h3>Masjid Ghanimah tul Muzaini</h3>
-                        <span class="edu-date">Jun 2014 – Aug 2015</span>
-                    </div>
-                    <p>Hifz e Quran, Memorization of the Holy Quran</p>
-                </div>
-            </div>
+        <h3 class="sub-title">Certifications</h3>
+        <div class="certs">
+            <div class="cert"><span class="year">2026</span><b>Claude Certified Architect – Foundations</b><small>Anthropic</small></div>
+            <div class="cert"><span class="year">2025</span><b>Blue Prism Certified Associate Developer</b><small>SS&amp;C Blue Prism</small></div>
+            <div class="cert"><span class="year">2024</span><b>Azure Developer Associate (AZ-204)</b><small>Microsoft</small></div>
+            <div class="cert"><span class="year">2022</span><b>100 Days of Code: Python Pro Bootcamp</b><small>Udemy</small></div>
+            <div class="cert"><span class="year">2020</span><b>Complete Full-Stack Web Development Bootcamp</b><small>Udemy</small></div>
         </div>
     </section>
 
-<!-- Contact Section -->
-<section id="contact" class="container reveal">
-    <h2>Contact</h2>
-    <div class="contact-details">
-        <p><strong>Location:</strong> Edmonton, AB, Canada</p>
-        <p><strong>Email:</strong> <a href="mailto:irshadosama78@gmail.com">irshadosama78@gmail.com</a></p>
-        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer">linkedin.com/in/osamaarshad1</a></p>
-        <p><strong>GitHub:</strong> <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer">github.com/OsamaArshad1</a></p>
-    </div>
-</section>
-
-<!-- Footer Section -->
-<footer>
-    <div class="footer-inner">
-        <div class="footer-brand">
-            <span class="nav-brand">Osama Arshad<span>.</span></span>
-            <p>Software Engineer building secure, bilingual, full-stack enterprise applications.</p>
+    <section id="education" class="section wrap reveal">
+        <div class="section-head"><span class="eyebrow">05 / Education</span><h2>Education and recognition</h2></div>
+        <div class="edu-grid">
+            <div class="card edu"><img src="comsats.jpg" alt="COMSATS logo" class="logo"><div><h3>COMSATS University Islamabad</h3><p class="muted">BS, Computer Science</p></div><span class="date">2019 – 2023</span></div>
+            <div class="card edu"><img src="pgc.png" alt="Punjab Group of Colleges logo" class="logo"><div><h3>Punjab Group of Colleges</h3><p class="muted">Intermediate, Computer Science</p></div><span class="date">2017 – 2019</span></div>
+            <div class="card edu"><img src="psck.png" alt="Pakistan School Salmiya logo" class="logo"><div><h3>Pakistan School Salmiya Kuwait</h3><p class="muted">Matriculation, Mathematics and Computer Science</p></div><span class="date">2015 – 2017</span></div>
+            <div class="card edu"><img src="wazara.jpg" alt="Masjid Ghanimah tul Muzaini logo" class="logo"><div><h3>Masjid Ghanimah tul Muzaini</h3><p class="muted">Hifz e Quran, memorization of the Holy Quran</p></div><span class="date">2014 – 2015</span></div>
         </div>
-        <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="footer-social">
-            <a href="mailto:irshadosama78@gmail.com" title="Email">Email</a>
-            <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer" title="LinkedIn">LinkedIn</a>
-            <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer" title="GitHub">GitHub</a>
+        <div class="two-col">
+            <div class="card"><h4>Honors and awards</h4><ul class="bullets small"><li>Hafiz-e-Qur'an, Government of Kuwait (2019)</li><li>Holy Qur'an Memorization Competition, 2nd and 3rd position</li><li>Quran Hafiz Competition 2018, 3rd position</li></ul></div>
+            <div class="card"><h4>Leadership and languages</h4><ul class="bullets small"><li>President, COMSATS Islamic and Cultural Society (Feb – Aug 2022)</li><li>Secretary General, same society (Sep 2021 – Jan 2022)</li><li>Urdu (native), English (professional), Arabic (limited working)</li></ul></div>
         </div>
-    </div>
-    <div class="footer-bottom">
-        <p>&copy; 2026 Osama Arshad. All rights reserved. <a href="#home">Back to Top ↑</a></p>
-    </div>
-</footer>
+    </section>
 
-<script src="script.js"></script>
+    <section id="contact" class="section wrap reveal">
+        <div class="contact-card">
+            <span class="eyebrow">06 / Contact</span>
+            <h2>Let's build something together</h2>
+            <p>I'm open to new software engineering roles and collaborations. Email or call me, whichever is easier for you.</p>
+            <div class="hero-cta">
+                <a href="mailto:irshadosama78@gmail.com" class="btn btn-primary">irshadosama78@gmail.com</a>
+                <a href="tel:+96566359706" class="btn btn-ghost">📞 +965-66359706</a>
+                <a href="https://www.linkedin.com/in/osamaarshad1/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+                <a href="https://github.com/OsamaArshad1" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer"><div class="wrap"><p>&copy; 2026 Osama Arshad · Kuwait</p><a href="#home">Back to top ↑</a></div></footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
